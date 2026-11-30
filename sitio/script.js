@@ -66,23 +66,6 @@ document.addEventListener("DOMContentLoaded", () => {
   );
   document.querySelectorAll(".revelar").forEach((el) => observadorRevelar.observe(el));
 
-  // ---------- Barras de progreso del estado de la misión ----------
-  const barras = document.querySelector(".barras");
-  const llenarBarras = () => {
-    barras.querySelectorAll("li").forEach((fila) => {
-      fila.querySelector("i").style.width = fila.dataset.valor + "%";
-    });
-  };
-  new IntersectionObserver(
-    (entradas, observador) => {
-      if (entradas[0].isIntersecting) {
-        llenarBarras();
-        observador.disconnect();
-      }
-    },
-    { threshold: 0.3 }
-  ).observe(barras);
-
   // ---------- Contadores de la sección de impacto ----------
   const contadores = document.querySelectorAll("[data-contador]");
   const animarContador = (el) => {
