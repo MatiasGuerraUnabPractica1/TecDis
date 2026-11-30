@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logotipo Centro Logístico Robotizado">
+  <defs>
+    <radialGradient id="marte" cx="38%" cy="32%" r="70%">
+      <stop offset="0" stop-color="#E27D3C"/>
+      <stop offset="0.6" stop-color="#C1440E"/>
+      <stop offset="1" stop-color="#8B2F0A"/>
+    </radialGradient>
+  </defs>
+  <!-- Planeta Marte -->
+  <circle cx="32" cy="32" r="30" fill="url(#marte)"/>
+  <ellipse cx="18" cy="44" rx="5" ry="3" fill="#8B2F0A" opacity=".55"/>
+  <circle cx="46" cy="18" r="3.2" fill="#8B2F0A" opacity=".5"/>
+  <circle cx="49" cy="42" r="2.2" fill="#8B2F0A" opacity=".45"/>
+  <!-- Brazo con garra -->
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 50 L24 36 L38 30"/>
+    <path d="M38 30 L48 22"/>
+    <path d="M38 30 L50 34"/>
+  </g>
+  <circle cx="24" cy="36" r="3.4" fill="#1A1A22" stroke="#fff" stroke-width="2.4"/>
+  <circle cx="38" cy="30" r="3.4" fill="#1A1A22" stroke="#fff" stroke-width="2.4"/>
+  <rect x="9" y="49" width="14" height="5" rx="2" fill="#fff"/>
+</svg>

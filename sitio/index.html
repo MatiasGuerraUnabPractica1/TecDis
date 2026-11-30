@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Centro Logístico Robotizado · Colonia Marciana 2.0</title>
+  <meta name="description" content="Proyecto 7 de la Colonia Marciana 2.0: un brazo robótico con garra que traslada y clasifica contenedores de suministros.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <!-- ============ ENCABEZADO ============ -->
+  <header class="encabezado" id="encabezado">
+    <div class="contenedor encabezado__fila">
+      <a href="#inicio" class="marca">
+        <img src="img/logo.svg" alt="" class="marca__logo" width="40" height="40">
+        <span class="marca__texto">
+          <strong>Centro Logístico Robotizado</strong>
+          <small>Colonia Marciana 2.0 · Proyecto 7</small>
+        </span>
+      </a>
+      <button class="menu-boton" id="menuBoton" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu" aria-label="Secciones">
+        <a href="#proyecto">Proyecto</a>
+        <a href="#objetivos">Objetivos</a>
+        <a href="#solucion">Solución</a>
+        <a href="#galeria">Imágenes</a>
+        <a href="#estado">Estado</a>
+        <a href="#equipo">Equipo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ BANNER ============ -->
+    <section class="banner" id="inicio">
+      <div class="estrellas" aria-hidden="true"></div>
+      <div class="contenedor banner__grilla">
+        <div class="banner__texto revelar">
+          <p class="banner__institucion">Universidad Andrés Bello · Facultad de Ingeniería · Proyectos IoT y Robótica</p>
+          <h1>Centro Logístico Robotizado</h1>
+          <p class="banner__subtitulo">Colonia Marciana 2.0 · Proyecto 7<br>Brazo robótico con garra</p>
+          <p class="banner__lema">Misión: mover suministros de forma segura.</p>
+          <div class="banner__acciones">
+            <a href="#proyecto" class="boton boton--primario">Conocer el proyecto</a>
+            <a href="#galeria" class="boton boton--secundario">Ver imágenes</a>
+          </div>
+        </div>
+        <figure class="banner__foto revelar">
+          <img src="img/portada.jpg" alt="Garra robótica azul impresa en 3D sobre una mesa de trabajo" width="447" height="820">
+        </figure>
+      </div>
+      <div class="banner__marte" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ DESCRIPCIÓN ============ -->
+    <section class="seccion" id="proyecto">
+      <div class="contenedor">
+        <div class="titulo-seccion revelar">
+          <span class="icono-circulo"><img src="img/iconos/cohete.png" alt=""></span>
+          <h2>Misión: mover suministros de forma segura</h2>
+        </div>
+
+        <div class="dos-columnas">
+          <div class="revelar">
+            <article class="bloque-texto">
+              <h3>La problemática</h3>
+              <p>En una colonia en Marte, los suministros llegan en contenedores que deben moverse y ordenarse continuamente. Mover carga a mano es un riesgo para los colonos: exige tiempo, esfuerzo físico y exposición en un entorno hostil.</p>
+            </article>
+            <article class="bloque-texto">
+              <h3>La solución propuesta</h3>
+              <p>Un <strong>brazo robótico con garra</strong> que toma cada contenedor en la zona de llegada y lo lleva a su zona de almacenamiento. Como cada zona corresponde a un tipo de carga, al trasladarlo también lo clasifica.</p>
+            </article>
+
+            <ul class="lista-iconos">
+              <li>
+                <span class="icono-circulo icono-circulo--chico"><img src="img/iconos/caja.png" alt=""></span>
+                <div><h4>Objetivo</h4><p>Clasificar y trasladar contenedores de suministros con un brazo robótico.</p></div>
+              </li>
+              <li>
+                <span class="icono-circulo icono-circulo--chico"><img src="img/iconos/flujo.png" alt=""></span>
+                <div><h4>Rol en la colonia</h4><p>Lleva cada contenedor de la zona de llegada a su zona de almacenamiento.</p></div>
+              </li>
+              <li>
+                <span class="icono-circulo icono-circulo--chico"><img src="img/iconos/ruta.png" alt=""></span>
+                <div><h4>Cómo clasifica</h4><p>Izquierda y derecha: cada zona es un tipo de carga.</p></div>
+              </li>
+            </ul>
+          </div>
+
+          <figure class="figura revelar">
+            <img src="img/prototipo-final.jpg" alt="Prototipo final del brazo logístico conectado a la placa ESP32" class="ampliable" loading="lazy">
+            <figcaption>Prototipo final del brazo logístico</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OBJETIVOS ============ -->
+    <section class="seccion seccion--gris" id="objetivos">
+      <div class="contenedor">
+        <div class="titulo-seccion revelar">
+          <span class="icono-circulo"><img src="img/iconos/bandera.png" alt=""></span>
+          <h2>Objetivos</h2>
+        </div>
+
+        <div class="objetivo-general revelar">
+          <span class="etiqueta">Objetivo general</span>
+          <p>Automatizar el traslado y la clasificación de contenedores de suministros en la Colonia Marciana mediante un brazo robótico con garra, reduciendo el riesgo de que los colonos muevan la carga a mano.</p>
+        </div>
+
+        <h3 class="subtitulo revelar">Objetivos específicos</h3>
+        <ol class="objetivos-especificos">
+          <li class="tarjeta revelar"><span class="numero">1</span><p>Diseñar en Tinkercad e imprimir en 3D la estructura del brazo y una garra paralela de dedos sincronizados.</p></li>
+          <li class="tarjeta revelar"><span class="numero">2</span><p>Controlar los 4 servomotores con una ESP32, con movimientos suaves y siempre dentro de límites seguros.</p></li>
+          <li class="tarjeta revelar"><span class="numero">3</span><p>Programar rutinas automáticas que, con un solo comando, trasladen el contenedor a la zona izquierda o derecha.</p></li>
+          <li class="tarjeta revelar"><span class="numero">4</span><p>Alimentar los actuadores con una fuente independiente (batería LiPo y UBEC de 5 V) para que tengan la fuerza necesaria.</p></li>
+          <li class="tarjeta revelar"><span class="numero">5</span><p>Conectar el brazo al dashboard de la colonia por WiFi y MQTT, informando qué contenedor se movió y a qué zona.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CARACTERÍSTICAS ============ -->
+    <section class="seccion" id="solucion">
+      <div class="contenedor">
+        <div class="titulo-seccion revelar">
+          <span class="icono-circulo"><img src="img/iconos/codigo.png" alt=""></span>
+          <h2>Código: un comando, siete pasos</h2>
+        </div>
+
+        <p class="intro revelar">Con un solo comando, <code>agarrar derecha</code> o <code>agarrar izquierda</code>, el brazo ejecuta una rutina completa. La zona elegida define el tipo de carga.</p>
+
+        <ol class="pasos revelar" id="pasos">
+          <li><span>1</span>Reposo</li>
+          <li><span>2</span>Bajar y agarrar</li>
+          <li><span>3</span>Levantar</li>
+          <li><span>4</span>Girar a la zona</li>
+          <li><span>5</span>Bajar y soltar</li>
+          <li><span>6</span>Levantar</li>
+          <li><span>7</span>Volver a reposo</li>
+        </ol>
+
+        <div class="dos-columnas dos-columnas--ancha">
+          <figure class="figura revelar">
+            <img src="img/rutina-fotogramas.jpg" alt="Seis fotogramas del video de prueba mostrando la rutina del brazo" class="ampliable" loading="lazy">
+            <figcaption>Fotogramas del video de prueba de la rutina automática</figcaption>
+          </figure>
+          <div class="tarjetas-apiladas">
+            <div class="tarjeta tarjeta--gris revelar"><h4>ESP32Servo</h4><p>Servo.h de Arduino no corre en ESP32, por eso usamos esta librería.</p></div>
+            <div class="tarjeta tarjeta--gris revelar"><h4>Movimiento suave</h4><p>1 grado cada 8 ms, siempre dentro de los límites de cada articulación.</p></div>
+            <div class="tarjeta tarjeta--gris revelar"><h4>agarrar derecha / izquierda</h4><p>La zona elegida define el tipo de carga.</p></div>
+          </div>
+        </div>
+
+        <!-- Arquitectura -->
+        <div class="titulo-seccion titulo-seccion--espaciado revelar">
+          <span class="icono-circulo"><img src="img/iconos/diagrama.png" alt=""></span>
+          <h2>Arquitectura: energía, control y actuadores</h2>
+        </div>
+
+        <div class="dos-columnas dos-columnas--ancha">
+          <figure class="figura figura--blanca revelar">
+            <img src="img/diagrama-bloques.png" alt="Diagrama de bloques: batería LiPo y UBEC alimentan los 4 servos; la ESP32 genera el PWM; enlace futuro por MQTT al dashboard" class="ampliable" loading="lazy">
+            <figcaption>Diagrama de bloques del sistema</figcaption>
+          </figure>
+          <div class="tarjetas-apiladas">
+            <div class="tarjeta tarjeta--gris revelar"><h4>Control</h4><p>ESP32 genera el PWM (50 Hz) de los 4 servos.</p></div>
+            <div class="tarjeta tarjeta--gris revelar"><h4>Energía</h4><p>LiPo 5200 mAh + UBEC YSIDO 5 V (hasta 8 A), GND común.</p></div>
+            <div class="tarjeta tarjeta--gris revelar"><h4>Enlace</h4><p>Monitor Serie por USB hoy; WiFi + MQTT al dashboard como siguiente hito.</p></div>
+          </div>
+        </div>
+
+        <!-- Tecnologías -->
+        <h3 class="subtitulo revelar">Tecnologías utilizadas</h3>
+        <ul class="tecnologias revelar">
+          <li><strong>ESP32</strong><span>Microcontrolador</span></li>
+          <li><strong>C++ / Arduino IDE</strong><span>Programación</span></li>
+          <li><strong>ESP32Servo</strong><span>Control PWM</span></li>
+          <li><strong>3 × Hitec HS-475HB</strong><span>Base, hombro y codo</span></li>
+          <li><strong>Microservo 9 g</strong><span>Garra</span></li>
+          <li><strong>LiPo 5200 mAh + UBEC 5 V</strong><span>Energía</span></li>
+          <li><strong>Tinkercad</strong><span>Modelado 3D</span></li>
+          <li><strong>PLA eSUN</strong><span>Impresión 3D</span></li>
+          <li><strong>WiFi + MQTT</strong><span>Próximo hito</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ MODELADO 3D / IMÁGENES ============ -->
+    <section class="seccion seccion--gris" id="galeria">
+      <div class="contenedor">
+        <div class="titulo-seccion revelar">
+          <span class="icono-circulo"><img src="img/iconos/cubo.png" alt=""></span>
+          <h2>Modelado 3D en Tinkercad</h2>
+        </div>
+
+        <div class="dos-columnas">
+          <div class="modelos revelar">
+            <img src="img/modelo-brazo.jpg" alt="Modelo 3D del brazo completo en Tinkercad" class="ampliable" loading="lazy">
+            <img src="img/modelo-garra.jpg" alt="Modelo 3D de la garra paralela en Tinkercad" class="ampliable" loading="lazy">
+          </div>
+          <ul class="lista-simple revelar">
+            <li><h4>Software y material</h4><p>Tinkercad · PLA eSUN azul</p></li>
+            <li><h4>Base en celosía</h4><p>Tres apoyos: menos material y más rigidez contra la torsión.</p></li>
+            <li><h4>Garra paralela</h4><p>Engranajes sincronizados y paralelogramo de 4 barras: ambos dedos cierran a la vez.</p></li>
+            <li><h4>Tolerancias</h4><p>Hubo que limar piezas para que el servo encajara.</p></li>
+          </ul>
+        </div>
+
+        <h3 class="subtitulo revelar">Galería del proyecto</h3>
+        <div class="galeria revelar">
+          <img src="img/portada.jpg" alt="Garra robótica impresa en 3D" class="ampliable" loading="lazy">
+          <img src="img/prototipo-final.jpg" alt="Prototipo final del brazo logístico" class="ampliable" loading="lazy">
+          <img src="img/modelo-brazo.jpg" alt="Modelo 3D del brazo" class="ampliable" loading="lazy">
+          <img src="img/modelo-garra.jpg" alt="Modelo 3D de la garra" class="ampliable" loading="lazy">
+          <img src="img/rutina-fotogramas.jpg" alt="Fotogramas de la rutina automática" class="ampliable" loading="lazy">
+          <img src="img/diagrama-bloques.png" alt="Diagrama de bloques del sistema" class="ampliable galeria__blanca" loading="lazy">
+        </div>
+        <p class="nota revelar">Haz clic en cualquier imagen para verla en grande.</p>
+      </div>
+    </section>
+
+    <!-- ============ ESTADO ============ -->
+    <section class="seccion" id="estado">
+      <div class="contenedor">
+        <div class="titulo-seccion revelar">
+          <span class="icono-circulo"><img src="img/iconos/bandera.png" alt=""></span>
+          <h2>Estado actual de la misión</h2>
+        </div>
+
+        <div class="estado">
+          <ul class="barras revelar">
+            <li data-valor="100" data-tono="verde"><span>Modelado 3D</span><div class="barra"><i></i></div><b>100%</b></li>
+            <li data-valor="95" data-tono="ambar"><span>Impresión 3D</span><div class="barra"><i></i></div><b>95%</b></li>
+            <li data-valor="90" data-tono="ambar"><span>Ensamble mecánico</span><div class="barra"><i></i></div><b>90%</b></li>
+            <li data-valor="100" data-tono="verde"><span>Alimentación externa</span><div class="barra"><i></i></div><b>100%</b></li>
+            <li data-valor="100" data-tono="verde"><span>Control manual (Monitor Serie)</span><div class="barra"><i></i></div><b>100%</b></li>
+            <li data-valor="100" data-tono="verde"><span>Rutinas automáticas</span><div class="barra"><i></i></div><b>100%</b></li>
+            <li data-valor="50" data-tono="ambar"><span>Clasificación automática</span><div class="barra"><i></i></div><b>50%</b></li>
+            <li data-valor="20" data-tono="rojo"><span>Enlace con dashboard</span><div class="barra"><i></i></div><b>20%</b></li>
+          </ul>
+
+          <aside class="demo revelar">
+            <h4>Demostración</h4>
+            <ol>
+              <li>Comandos manuales: <code>b</code>, <code>h</code>, <code>c</code>, <code>g</code></li>
+              <li><code>agarrar derecha</code></li>
+              <li><code>agarrar izquierda</code></li>
+              <li><code>reposo</code> y <code>x</code></li>
+            </ol>
+          </aside>
+        </div>
+
+        <!-- Anomalías -->
+        <div class="titulo-seccion titulo-seccion--espaciado revelar">
+          <span class="icono-circulo"><img src="img/iconos/alerta.png" alt=""></span>
+          <h2>Anomalías de misión</h2>
+        </div>
+
+        <div class="anomalias">
+          <article class="tarjeta tarjeta--gris revelar">
+            <header><span class="codigo-imp">IMP-01</span><span class="insignia insignia--ambar">Parcial</span></header>
+            <h4>Juego en el cuerno del microservo</h4>
+            <p><strong>Solución:</strong> fijación provisoria; v2 con insertos de latón.</p>
+          </article>
+          <article class="tarjeta tarjeta--gris revelar">
+            <header><span class="codigo-imp">IMP-02</span><span class="insignia insignia--verde">Resuelto</span></header>
+            <h4>Servos sin fuerza alimentados por el PC</h4>
+            <p><strong>Solución:</strong> batería LiPo 5200 mAh + UBEC 5 V.</p>
+          </article>
+          <article class="tarjeta tarjeta--gris revelar">
+            <header><span class="codigo-imp">IMP-03</span><span class="insignia insignia--verde">Resuelto</span></header>
+            <h4>La garra no sujetaba objetos</h4>
+            <p><strong>Solución:</strong> cinta aislante para dar grosor y fricción.</p>
+          </article>
+          <article class="tarjeta tarjeta--gris revelar">
+            <header><span class="codigo-imp">IMP-04</span><span class="insignia insignia--verde">Resuelto</span></header>
+            <h4>Microservo SG90 quemado</h4>
+            <p><strong>Solución:</strong> reemplazo y ajuste del ángulo de cierre.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMOS PASOS (INFORMACIÓN ADICIONAL) ============ -->
+    <section class="seccion seccion--gris" id="futuro">
+      <div class="contenedor">
+        <div class="titulo-seccion revelar">
+          <span class="icono-circulo"><img src="img/iconos/ruta.png" alt=""></span>
+          <h2>Próximos pasos y lecciones</h2>
+        </div>
+
+        <div class="dos-columnas dos-columnas--iguales">
+          <div class="revelar">
+            <h3 class="subtitulo subtitulo--naranja">Próximos pasos</h3>
+            <ol class="pasos-futuros">
+              <li><span class="numero">1</span><div><h4>Conectar al dashboard</h4><p>Publicar por MQTT qué contenedor se movió y a qué zona.</p></div></li>
+              <li><span class="numero">2</span><div><h4>Clasificación automática</h4><p>Que el brazo identifique el tipo de carga solo.</p></div></li>
+              <li><span class="numero">3</span><div><h4>Garra v2</h4><p>Dedos con goma en vez de cinta y cierre que no fuerce el servo.</p></div></li>
+            </ol>
+          </div>
+          <div class="revelar">
+            <h3 class="subtitulo subtitulo--naranja">Lecciones aprendidas</h3>
+            <ul class="lecciones">
+              <li class="tarjeta"><span class="icono-circulo icono-circulo--chico"><img src="img/iconos/rayo.png" alt=""></span><p>Los servos grandes necesitan su propia fuente.</p></li>
+              <li class="tarjeta"><span class="icono-circulo icono-circulo--chico"><img src="img/iconos/codigo.png" alt=""></span><p>El código de Arduino no siempre sirve en ESP32.</p></li>
+              <li class="tarjeta"><span class="icono-circulo icono-circulo--chico"><img src="img/iconos/cubo.png" alt=""></span><p>La impresión 3D no es exacta: hay que dejar holgura.</p></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="impacto revelar">
+          <h3>Valor e impacto para la colonia</h3>
+          <div class="impacto__grilla">
+            <div><strong data-contador="1">0</strong><span>comando para una rutina completa</span></div>
+            <div><strong data-contador="7">0</strong><span>pasos automáticos por traslado</span></div>
+            <div><strong data-contador="4">0</strong><span>servos controlados por una ESP32</span></div>
+            <div><strong data-contador="2">0</strong><span>zonas de carga clasificadas</span></div>
+          </div>
+          <p>Automatizar la logística libera a los colonos de una tarea repetitiva y riesgosa, y deja la base lista para integrarse al dashboard de la colonia. Es un prototipo de bajo costo, impreso en 3D y fácil de reproducir.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EQUIPO ============ -->
+    <section class="seccion" id="equipo">
+      <div class="contenedor">
+        <div class="titulo-seccion revelar">
+          <span class="icono-circulo"><img src="img/iconos/cohete.png" alt=""></span>
+          <h2>Integrantes</h2>
+        </div>
+        <ul class="equipo">
+          <li class="miembro revelar"><span class="avatar">VM</span><h4>Vicente Mori</h4><p>Misión y presentación</p></li>
+          <li class="miembro revelar"><span class="avatar">CF</span><h4>Cristóbal Farías</h4><p>Modelado 3D</p></li>
+          <li class="miembro revelar"><span class="avatar">GG</span><h4>Gonzalo Guerra</h4><p>Estado y demostración</p></li>
+          <li class="miembro revelar"><span class="avatar">MG</span><h4>Matías Guerra</h4><p>Código y próximos pasos</p></li>
+          <li class="miembro revelar"><span class="avatar">MG</span><h4>Matthias Garrido</h4><p>Arquitectura y anomalías</p></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE ============ -->
+  <footer class="pie">
+    <div class="estrellas" aria-hidden="true"></div>
+    <div class="contenedor pie__contenido">
+      <img src="img/logo.svg" alt="" width="64" height="64">
+      <p class="pie__titulo">Gracias por su atención</p>
+      <p class="pie__sub">Colonia Marciana 2.0 · Proyecto 7: Centro Logístico Robotizado</p>
+      <p class="pie__inst">Universidad Andrés Bello · Facultad de Ingeniería · Proyectos IoT y Robótica · <span id="anio"></span></p>
+    </div>
+  </footer>
+
+  <!-- Visor de imágenes -->
+  <div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
+    <button class="visor__cerrar" id="visorCerrar" aria-label="Cerrar">×</button>
+    <img id="visorImagen" alt="">
+    <p id="visorTexto"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
