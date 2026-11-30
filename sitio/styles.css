@@ -151,7 +151,7 @@ code {
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: 1.3fr 1fr;
+  grid-template-columns: 1fr 1.15fr;
   gap: 3rem;
   align-items: center;
 }
@@ -179,13 +179,13 @@ code {
 
 .banner__foto {
   justify-self: end;
-  width: min(100%, 380px);
+  width: 100%;
   border-radius: 18px;
   overflow: hidden;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
   border: 3px solid rgba(226, 125, 60, 0.4);
 }
-.banner__foto img { width: 100%; aspect-ratio: 447 / 600; object-fit: cover; object-position: center 60%; }
+.banner__foto img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: 40% center; }
 
 /* ---------------- Secciones ---------------- */
 .seccion { padding: 90px 0; }
@@ -381,6 +381,15 @@ code {
 }
 .galeria img:hover { transform: scale(1.03); }
 .galeria .galeria__blanca { object-fit: contain; background: var(--blanco); padding: 0.6rem; }
+.galeria__video {
+  grid-row: span 2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radio);
+  background: var(--oscuro);
+  box-shadow: var(--sombra);
+}
 
 .nota { color: var(--gris); font-size: 0.92rem; margin-top: 0.8rem; }
 
@@ -496,8 +505,7 @@ code {
   .menu a { padding: 0.8rem 0; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
 
   .banner__grilla, .dos-columnas, .dos-columnas--ancha { grid-template-columns: 1fr; }
-  .banner__foto { justify-self: center; width: min(100%, 520px); }
-  .banner__foto img { aspect-ratio: 4 / 3; object-position: center 45%; }
+  .banner__foto { justify-self: center; width: min(100%, 640px); }
   .impacto__grilla { grid-template-columns: repeat(2, 1fr); }
 }
 
